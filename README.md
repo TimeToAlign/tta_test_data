@@ -13,6 +13,7 @@ data/
 ├── audiveris/              An Audiveris .omr book (Chaminade, Sérénade op. 29)
 ├── fixtures/               Synthetic fixtures (corrupt files, ATON, .lab)
 ├── hendrix/                TiLiA hierarchy timelines for the Watchtower genesis study
+├── metric/                 Sources of metric maps: beat grids, beat tables, hypermeter, stored vs printed signatures
 ├── midi/                   Performance + score MIDI specimens
 ├── mtd/                    Musical Theme Dataset sample (four themes, MTD's archive layout)
 ├── performance_precision/  Performance-precision benchmark inputs
