@@ -11,7 +11,7 @@
 | Copied | 2026-11-29 |
 
 Taken, byte-identical: `analysis.txt`, `analysis_automatic.rntxt`,
-`score.mxl`. Not taken: `analysis_DT.txt` (licence below), `remote.json`
+`analysis_DT.txt`, `score.mxl`. Not taken: `remote.json`
 (links to the DCML sources) and `Working/DCML_analysis.tsv` (the table
 `analysis.txt` was converted from).
 
@@ -27,10 +27,10 @@ licence file.
 | `analysis.txt` | converted automatically from the DCML corpus *The Annotated Mozart Sonatas* (`K280-3.tsv`, <https://github.com/DCMLab/mozart_piano_sonatas>), as its header states | CC BY-NC-SA 4.0, as its header states |
 | `analysis_automatic.rntxt` | AugmentedNet v1.9.1 (<https://github.com/napulen/AugmentedNet>), made for When in Rome | CC BY-SA 4.0 (new content) |
 | `score.mxl` | MuseScore 3.6.2 export (2022-08-05) of the DCML score `MS3/K280-3.mscx` | CC BY-NC-SA 4.0 (the DCML corpus) |
-| `analysis_DT.txt`, not copied | Yosef Goldenberg, proof-read by Dmitri Tymoczko and David Castro; from Tymoczko's collection of RomanText analyses, in that format originally | none stated, here or at its source; therefore not redistributed |
+| `analysis_DT.txt` | Yosef Goldenberg, proof-read by Dmitri Tymoczko and David Castro; from Tymoczko's collection of RomanText analyses, in that format originally | none stated, here or at its source; included at the request of the corpus maintainer |
 
 `analysis_DT.txt` at that commit: SHA-256
-`2381c44d29bb40042cb575c7badcc24d070db14a937d028b48d7e226c0aebb5f`, 1,410
+`72d0d22b467ec6c5ea337f565882ecaf783529c1eb3dd39c97b2f9fc56032211`, 1,410
 bytes, <https://raw.githubusercontent.com/MarkGotham/When-in-Rome/1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35/Corpus/Piano_Sonatas/Mozart,_Wolfgang_Amadeus/K280/3/analysis_DT.txt>.
 Its first chord is `m0 b3 F: I` under `Time signature: 3/8`, the statement
 `analysis_automatic.rntxt` makes too.
